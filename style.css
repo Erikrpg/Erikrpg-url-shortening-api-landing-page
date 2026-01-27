@@ -70,9 +70,12 @@ nav > ul > .right > li > a {
 .top {
   margin-top: 78px;
   padding-left: 165px;
+  padding-bottom: 152px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: relative;
+  /* background-color: tomato; */
 }
 
 .top-left {
@@ -94,4 +97,37 @@ nav > ul > .right > li > a {
   font-weight: 500;
   color: #9e9aa8;
   line-height: 36px;
+}
+
+form {
+  background-color: #3a3054;
+  position: absolute;
+  bottom: -80px;
+  left: 50%;
+  transform: translate(-50%);
+  padding: 52px 65px;
+  border-radius: 10px;
+  display: flex;
+  gap: 24px;
+}
+
+#search {
+  width: 779px;
+  padding: 14px 32px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 36px;
+  color: #99979d;
+  border-radius: 10px;
+  border: none;
+}
+
+#search-btn {
+  padding: 18px 41px;
+  background-color: #2bd0d0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
 }
